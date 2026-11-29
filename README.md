@@ -50,6 +50,8 @@ Special Thanks to **Clownacy** for the marvelous emulator!
 
 Remake of the original **Commodore PET Hyper-Wurm (1981) (Von Thomask)** and **TRS-80 Hyper-Wurm (1979) (F. Seger)**.
 
+[**Explore wurm.pno →**](https://github.com/TrueArChanum/wurm.pno)
+
 There also is a true successor: **Hyperwurm is back\!**
 
 <img width="550" height="412" alt="image" src="https://github.com/user-attachments/assets/8c0c95ac-64af-43f5-a728-7025019141e2" />
