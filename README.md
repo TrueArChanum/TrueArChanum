@@ -84,6 +84,8 @@ Assets under the CC0 1.0 or CC BY 3.0 licenses:
 - True Love [Epic Orchestral]              > `true_love`
 - Night of the Streets [Horror/Suspense]   > `night_of_the_streets`
 
+[**Explore chess.pno →**](https://github.com/TrueArChanum/chess.pno)
+
 ---
 
 
