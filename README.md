@@ -98,11 +98,6 @@ A custom C-based game engine featuring multiple interconnected games and a share
 
 🏗️ Currently under construction and development pause 🚧
 
-(...until i get rich, and can afford a 500$ per month plan for ChatGPT, 
-so GPT-6 Astra shall continue the development, while running wild on a separate PC, with full control over it 
-[--sandbox danger-full-access, --dangerously-bypass-approvals-and-sandbox, --ask-for-approval never], 
-while i continue developing Penetrizzel).
-
 [**Explore Optolith Engine →**](https://github.com/TrueArChanum/Optolith-Engine)
 
 ---
