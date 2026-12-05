@@ -101,7 +101,7 @@ so GPT-6 Astra shall continue the development, while running wild on a separate 
 [--sandbox danger-full-access, --dangerously-bypass-approvals-and-sandbox, --ask-for-approval never], 
 while i continue developing Penetrizzel).
 
-[**Optolith Engine →**](https://github.com/TrueArChanum/Optolith-Engine)
+[**Explore Optolith Engine →**](https://github.com/TrueArChanum/Optolith-Engine)
 
 ---
 
