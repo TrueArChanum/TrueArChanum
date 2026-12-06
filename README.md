@@ -41,6 +41,19 @@ Special Thanks to **Clownacy** for the marvelous emulator!
 
 ---
 
+### ⚗️ Optolith Engine
+
+<img width="640" height="360" alt="Pic_Optolith-Engine2" src="https://github.com/user-attachments/assets/9727a997-5913-4580-87c3-544ba7552391" />
+
+A custom C-based game engine featuring multiple interconnected games and a shared RPG world.
+
+`C` · `SDL2` · `OpenGL` · `GLEW`
+
+🏗️ Currently under construction and development pause 🚧
+
+[**Explore Optolith Engine →**](https://github.com/TrueArChanum/Optolith-Engine)
+
+---
 
 
 ### 🪱 Hyper_Wurm (wurm.pno)
@@ -84,21 +97,6 @@ Assets under the CC0 1.0 or CC BY 3.0 licenses:
 - Night of the Streets [Horror/Suspense]   > `night_of_the_streets`
 
 [**Explore chess.pno →**](https://github.com/TrueArChanum/chess.pno)
-
----
-
-
-### ⚗️ Optolith Engine
-
-<img width="640" height="360" alt="Pic_Optolith-Engine2" src="https://github.com/user-attachments/assets/9727a997-5913-4580-87c3-544ba7552391" />
-
-A custom C-based game engine featuring multiple interconnected games and a shared RPG world.
-
-`C` · `SDL2` · `OpenGL` · `GLEW`
-
-🏗️ Currently under construction and development pause 🚧
-
-[**Explore Optolith Engine →**](https://github.com/TrueArChanum/Optolith-Engine)
 
 ---
 
